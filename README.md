@@ -1,7 +1,7 @@
 # Lesion-level fidelity of diffusion denoising reconstruction in retinal fundus images
 
 Code for the paper *"Lesion-Level Fidelity of Diffusion Denoising Reconstruction in Retinal Fundus
-Images: Recoverability and Sampler Stochasticity"* (submitted). It contains the U-Net denoiser and the
+Images: Soft-Exudate Recoverability and Sampler Stochasticity"* (submitted). It contains the U-Net denoiser and the
 DDPM/DDIM samplers, the training of the two APTOS-trained denoisers (A32, A64), the forward corruption
 and reconstruction runs, lesion and control region construction, the recoverability and
 contrast-sensitivity measures and their statistics, the DDR replication, the LED stress test and
