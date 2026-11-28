@@ -1,0 +1,72 @@
+{
+  "model": {
+    "image_size": 512,
+    "in_channels": 3,
+    "out_channels": 3,
+    "base_channels": 64,
+    "channel_multipliers": [
+      1,
+      2,
+      4
+    ],
+    "num_res_blocks": 2,
+    "attention_resolutions": [
+      128
+    ],
+    "dropout": 0.1,
+    "num_groups": 32,
+    "time_embedding_dim": 128
+  },
+  "preprocessing": {
+    "image_size": 512,
+    "fov_crop": true,
+    "resize_mode": "pad",
+    "pad_value": 0.0,
+    "normalize_range": [
+      -1.0,
+      1.0
+    ],
+    "interpolation": "bilinear"
+  },
+  "augmentation": {
+    "enabled": true,
+    "horizontal_flip_prob": 0.5,
+    "max_rotation_degrees": 10.0
+  },
+  "training": {
+    "max_update_attempts": 77175,
+    "seed": 1234,
+    "activation_recomputation": "ResBlock nonreentrant preserve_rng_state",
+    "microbatch": 2,
+    "accumulation": 2,
+    "effective_batch": 4,
+    "target_epochs": 100,
+    "memory_fraction": 0.75,
+    "workers": 2,
+    "prefetch_factor": 2,
+    "learning_rate": 0.0002,
+    "weight_decay": 0,
+    "grad_clip": 1,
+    "amp": true,
+    "lr_schedule": "cosine",
+    "checkpoint_every": 250,
+    "validation_every": 1000,
+    "validation_scope": "all validation images",
+    "validation_timesteps": [
+      23,
+      132,
+      427,
+      999
+    ]
+  },
+  "diffusion": {
+    "schedule": "linear",
+    "T": 1000,
+    "beta_start": 0.0001,
+    "beta_end": 0.02
+  },
+  "counts": {
+    "train": 3087,
+    "val": 423
+  }
+}

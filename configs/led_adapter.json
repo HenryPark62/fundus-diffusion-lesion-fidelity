@@ -1,0 +1,19 @@
+{
+  "_note": "LED adapter settings used for the LED experiments (taken from the configuration recorded for the published run). repo and checkpoint are overridden at run time by LED_REPO and LED_CKPT (src/utils/paths.py).",
+  "external_adapter": "vp_gain_correction_no_input_clipping",
+  "evaluation_resolution": 512,
+  "precision": "float32",
+  "baseline_models": {
+    "led": {
+      "repo": "third_party/LED",
+      "checkpoint": "third_party/led.bin",
+      "native_resolution": 512,
+      "inference_steps": 50,
+      "max_cond_t": 800,
+      "effective_nfe": 41,
+      "eta": 0.0,
+      "stochastic": true,
+      "backend": null
+    }
+  }
+}

@@ -1,0 +1,34 @@
+# Versions used for the experiments (Python 3.12.10, Windows 11, one NVIDIA GeForce RTX 5070 Ti 16 GB).
+# torch/CUDA and the GPU are recorded in the training provenance of A32/A64; the other versions were read
+# from the two experiment virtual environments after the experiments (they were not recorded per run).
+# statsmodels was added after the main reconstruction collection, only for the supplementary mixed models.
+#
+# CUDA build of torch/torchvision (as used):
+#   pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+# then:
+#   pip install -r requirements.txt
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.6
+pyarrow==25.0.1
+statsmodels==0.15.0
+scikit-image==0.26.0
+pillow==12.3.0
+opencv-python-headless==5.0.0.93
+PyYAML==6.0.3
+pydantic==2.13.5
+matplotlib==3.11.2
+tqdm==4.70.1
+pytest==9.1.1
+
+# Data download helpers (optional)
+kagglehub==1.0.2
+gdown==6.4.0
+
+# LED experiments only. They ran in a second environment that reused the packages above and added:
+diffusers==0.14.0
+huggingface-hub==0.25.2
+omegaconf==2.4.0
+einops==0.8.2

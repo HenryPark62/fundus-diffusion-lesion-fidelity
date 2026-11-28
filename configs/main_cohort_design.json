@@ -1,0 +1,94 @@
+{
+  "version": "main_cohort",
+  "models": [
+    "A32",
+    "A64"
+  ],
+  "checkpoint_selection": "minimum validation epsilon MSE; earliest tie",
+  "training_output": "outputs/aptos_capacity_v3",
+  "cohort_manifest_sha256": "bc19b9f0a21db28d043b37d3d5961389da159c8a5c2e3833aac27ac743d77f25",
+  "image_count": 81,
+  "recoverability_lesions": 150,
+  "mechanistic_selection": "one per eligible image; nearest within-image median area; label tie-break",
+  "mechanistic_lesions": 40,
+  "sentinel_lesions": 14,
+  "t_grid": [
+    0,
+    2,
+    5,
+    11,
+    23,
+    43,
+    77,
+    132,
+    214,
+    318,
+    427,
+    529,
+    619,
+    700
+  ],
+  "anchor_t": [
+    77,
+    132,
+    214,
+    318
+  ],
+  "lambda": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "eta": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "forward_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "primary_forward_index": 0,
+  "reverse_seed_start": 20000000,
+  "M_ddpm": 16,
+  "M_positive_eta": 8,
+  "M_zero_eta": 1,
+  "M_robustness": 64,
+  "precision": "float32",
+  "inference_batch": 1,
+  "contrast_denominator_cutoff": 0.0001,
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20261023,
+  "primary_family_size": 6,
+  "family_ci_quantiles": [
+    0.004166666666666667,
+    0.9958333333333333
+  ],
+  "automatic_stages": [
+    "wait_for_training_complete",
+    "audit_and_freeze",
+    "bounded_aptos_validation_pilot",
+    "volume_and_timing_report"
+  ],
+  "large_inference_queue_enabled": false,
+  "pending_external_blocks": [
+    "DDR official integrity/GT mapping",
+    "public pretrained mechanism qualification",
+    "clinical reader or grader/GT",
+    "measurement operator and guidance"
+  ],
+  "stop_on": [
+    "training failure",
+    "hash mismatch",
+    "nonfinite",
+    "OOM",
+    "disk free below100GiB",
+    "pilot timeout"
+  ],
+  "_note": "Copy of the hand-written design record outputs/main_cohort/resolved_design.json of the published run (training_output path made relative). scripts/plan_main_evaluation.py uses only t_grid; cohort_manifest_sha256 is the published value and differs for a new cohort preparation."
+}

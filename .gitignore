@@ -1,0 +1,15 @@
+# Data, weights and experiment outputs are never part of this repository
+data/
+outputs/
+third_party/*
+!third_party/README.md
+private/
+paper/figures/out/
+paper/tables_generated/
+*.pt
+*.pth
+*.bin
+*.npz
+__pycache__/
+*.py[cod]
+.pytest_cache/

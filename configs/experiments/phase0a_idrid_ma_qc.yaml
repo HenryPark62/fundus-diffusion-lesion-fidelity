@@ -1,0 +1,11 @@
+# Phase 0A: IDRiD microaneurysm (MA) data pipeline QC.
+# Not a diffusion run — no model is trained or evaluated here. See
+# scripts/build_idrid_ma_manifest.py.
+
+data_config: configs/data/idrid.yaml
+
+output_dir: outputs/data_qc
+
+seed: 1234
+val_fraction: 0.15   # fraction of the official 54-image training set carved out for validation
+n_qc_figures: 6
